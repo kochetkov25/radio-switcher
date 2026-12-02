@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+publish/
+dist/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Signing certificates and private keys
+*.pfx
+*.p12

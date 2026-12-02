@@ -1,0 +1,35 @@
+<Window x:Class="RadioSwitcher.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="RadioSwitcher"
+        Icon="Assets/RadioSwitcher.ico"
+        Width="440"
+        Height="440"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Focusable="False"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Topmost="True"
+        WindowStyle="None">
+    <Grid>
+        <Canvas x:Name="SectorsCanvas" />
+        <Grid Width="160" Height="160">
+            <Ellipse x:Name="CenterEllipse"
+                     Fill="#F01D232A"
+                     Stroke="#80434A54"
+                     StrokeThickness="1.5" />
+            <StackPanel VerticalAlignment="Center" Margin="12,0">
+                <TextBlock x:Name="SelectionText"
+                           Foreground="White"
+                           FontSize="18"
+                           FontWeight="SemiBold"
+                           TextAlignment="Center"
+                           TextTrimming="CharacterEllipsis" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
